@@ -1,0 +1,416 @@
+{
+  "0xb0340": {
+    "values": [
+      "0xbbb1d9b9",
+      "0x4d8a00be",
+      "0x61aa6017"
+    ],
+    "constant_locations": [
+      [
+        "0xf1b20"
+      ],
+      [
+        "0xb51e0"
+      ],
+      [
+        "0xd8610"
+      ]
+    ]
+  },
+  "0xb3508": {
+    "values": [
+      "0x19074682",
+      "0x38d99e12",
+      "0xa4e1c9d"
+    ],
+    "constant_locations": [
+      [
+        "0xc8040"
+      ],
+      [
+        "0xdbd5c"
+      ],
+      [
+        "0xda8fc"
+      ]
+    ]
+  },
+  "0xb7ec4": {
+    "values": [
+      "0x5c8a255c",
+      "0x5a3444f9",
+      "0xecb54935"
+    ],
+    "constant_locations": [
+      [
+        "0xc70c0"
+      ],
+      [
+        "0xed110"
+      ],
+      [
+        "0xcbfb0"
+      ]
+    ]
+  },
+  "0xb8020": {
+    "values": [
+      "0xd8f5f795",
+      "0xee7fbd8c",
+      "0x4602c048"
+    ],
+    "constant_locations": [
+      [
+        "0xc9510"
+      ],
+      [
+        "0xb34e8"
+      ],
+      [
+        "0xc95a8"
+      ]
+    ]
+  },
+  "0xb9d90": {
+    "values": [
+      "0x85a741b0",
+      "0x8bae23d4",
+      "0x7e0c097e"
+    ],
+    "constant_locations": [
+      [
+        "0xf16d0"
+      ],
+      [
+        "0x122280"
+      ],
+      [
+        "0xc75d8"
+      ]
+    ]
+  },
+  "0xc8628": {
+    "values": [
+      "0x7053cd73",
+      "0xace2d707",
+      "0x946acba2"
+    ],
+    "constant_locations": [
+      [
+        "0xb9b48"
+      ],
+      [
+        "0xecc64"
+      ],
+      [
+        "0xc7400"
+      ]
+    ]
+  },
+  "0xca828": {
+    "values": [
+      "0x12c6904a",
+      "0x419cdff9",
+      "0xb514e857"
+    ],
+    "constant_locations": [
+      [
+        "0xf1e60"
+      ],
+      [
+        "0xe9bc8"
+      ],
+      [
+        "0xc6e00"
+      ]
+    ]
+  },
+  "0xcc5fc": {
+    "values": [
+      "0xc9c4900c",
+      "0x7fc268ce",
+      "0x4a7cd29d"
+    ],
+    "constant_locations": [
+      [
+        "0xeba80"
+      ],
+      [
+        "0xf2798"
+      ],
+      [
+        "0xb4fa8"
+      ]
+    ]
+  },
+  "0xcce50": {
+    "values": [
+      "0x4b53e420",
+      "0xb53ad4ba",
+      "0xd361ac82"
+    ],
+    "constant_locations": [
+      [
+        "0xd87e0"
+      ],
+      [
+        "0xb1fb8"
+      ],
+      [
+        "0xee2a8"
+      ]
+    ]
+  },
+  "0xce5b8": {
+    "values": [
+      "0x3dbf3a24",
+      "0xb1d05828",
+      "0xf87e8d9e"
+    ],
+    "constant_locations": [
+      [
+        "0x124308"
+      ],
+      [
+        "0xdb8c4"
+      ],
+      [
+        "0xc99e4"
+      ]
+    ]
+  },
+  "0xd7330": {
+    "values": [
+      "0xbb6c6f97",
+      "0xffa84726",
+      "0x682caa26"
+    ],
+    "constant_locations": [
+      [
+        "0xee2ac"
+      ],
+      [
+        "0xb4688"
+      ],
+      [
+        "0xc958c"
+      ]
+    ]
+  },
+  "0xdc018": {
+    "values": [
+      "0xc76e97a",
+      "0xc0feddf4",
+      "0xe2fd645a"
+    ],
+    "constant_locations": [
+      [
+        "0x131d9c"
+      ],
+      [
+        "0xc6848"
+      ],
+      [
+        "0x13e440"
+      ]
+    ]
+  },
+  "0xea098": {
+    "values": [
+      "0x16e8e115",
+      "0x30341702",
+      "0x271eab9d"
+    ],
+    "constant_locations": [
+      [
+        "0xca610"
+      ],
+      [
+        "0xebd8c"
+      ],
+      [
+        "0xc6d30"
+      ]
+    ]
+  },
+  "0xee440": {
+    "values": [
+      "0x6c46eb1c",
+      "0x184c1f17",
+      "0xfe8051ec"
+    ],
+    "constant_locations": [
+      [
+        "0xf10a0"
+      ],
+      [
+        "0x10b500"
+      ],
+      [
+        "0xf11b8"
+      ]
+    ]
+  },
+  "0xefe08": {
+    "values": [
+      "0xf4d944c5",
+      "0xb4400ef5",
+      "0x96d16612"
+    ],
+    "constant_locations": [
+      [
+        "0xb6c24"
+      ],
+      [
+        "0xc6e04"
+      ],
+      [
+        "0xb02ec"
+      ]
+    ]
+  },
+  "0xf2cc4": {
+    "values": [
+      "0xcc61c6b0",
+      "0x41885b99",
+      "0x6fa8e39"
+    ],
+    "constant_locations": [
+      [
+        "0xcc2d8"
+      ],
+      [
+        "0xb22e0"
+      ],
+      [
+        "0xb5100"
+      ]
+    ]
+  },
+  "0xf4390": {
+    "values": [
+      "0xa29b38ef",
+      "0x22e8338b",
+      "0x4103aa02"
+    ],
+    "constant_locations": [
+      [
+        "0xcc054"
+      ],
+      [
+        "0xc6884"
+      ],
+      [
+        "0x13df98"
+      ]
+    ]
+  },
+  "0x10b918": {
+    "values": [
+      "0x696c08dd",
+      "0x654a30cf",
+      "0x210c04a9"
+    ],
+    "constant_locations": [
+      [
+        "0xd849c"
+      ],
+      [
+        "0xf27b4"
+      ],
+      [
+        "0xedc28"
+      ]
+    ]
+  },
+  "0x1222b8": {
+    "values": [
+      "0x5cb4a9b9",
+      "0xac8730be",
+      "0x7f83a3ff"
+    ],
+    "constant_locations": [
+      [
+        "0xb265c"
+      ],
+      [
+        "0xc848c"
+      ],
+      [
+        "0xccdc0"
+      ]
+    ]
+  },
+  "0x123f18": {
+    "values": [
+      "0xf05d2235",
+      "0x65699f78",
+      "0xb895a2c6"
+    ],
+    "constant_locations": [
+      [
+        "0xf12f0"
+      ],
+      [
+        "0xe83a0"
+      ],
+      [
+        "0xf2168"
+      ]
+    ]
+  },
+  "0x124520": {
+    "values": [
+      "0xfd2054e9",
+      "0x74a437ac",
+      "0x7d4741b6"
+    ],
+    "constant_locations": [
+      [
+        "0xebf30"
+      ],
+      [
+        "0xed6fc"
+      ],
+      [
+        "0x10b6e8"
+      ]
+    ]
+  },
+  "0x1252d0": {
+    "values": [
+      "0x330f5b72",
+      "0x417fb678",
+      "0x66f2e004"
+    ],
+    "constant_locations": [
+      [
+        "0xd84c8"
+      ],
+      [
+        "0x124f70"
+      ],
+      [
+        "0xb1fbc"
+      ]
+    ]
+  },
+  "0x132080": {
+    "values": [
+      "0x68da3de8",
+      "0x652609a",
+      "0x2840f358"
+    ],
+    "constant_locations": [
+      [
+        "0xcc36c"
+      ],
+      [
+        "0xe7d80"
+      ],
+      [
+        "0xb4c94"
+      ]
+    ]
+  }
+}

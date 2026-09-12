@@ -1,0 +1,764 @@
+{
+  "initializer_table": "0xb3088",
+  "integrity_tables": 23,
+  "all_matched": true,
+  "image_base": 0,
+  "scope": "All three model accumulators occur as stored expected constants; listing references recorded separately. Full live SDK execution not performed.",
+  "results": [
+    {
+      "table": "0xb0340",
+      "ranges": 299,
+      "bytes": 8725,
+      "computed": [
+        "0xbbb1d9b9",
+        "0x4d8a00be",
+        "0x61aa6017"
+      ],
+      "constant_locations": [
+        [
+          "0xf1b20"
+        ],
+        [
+          "0xb51e0"
+        ],
+        [
+          "0xd8610"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xf1b20"
+        ],
+        [
+          "0xb51e0"
+        ],
+        [
+          "0xd8610"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xb3508",
+      "ranges": 306,
+      "bytes": 104096,
+      "computed": [
+        "0x19074682",
+        "0x38d99e12",
+        "0xa4e1c9d"
+      ],
+      "constant_locations": [
+        [
+          "0xc8040"
+        ],
+        [
+          "0xdbd5c"
+        ],
+        [
+          "0xda8fc"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xc8040"
+        ],
+        [
+          "0xdbd5c"
+        ],
+        [
+          "0xda8fc"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xb7ec4",
+      "ranges": 5,
+      "bytes": 12008,
+      "computed": [
+        "0x5c8a255c",
+        "0x5a3444f9",
+        "0xecb54935"
+      ],
+      "constant_locations": [
+        [
+          "0xc70c0"
+        ],
+        [
+          "0xed110"
+        ],
+        [
+          "0xcbfb0"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xc70c0"
+        ],
+        [
+          "0xed110"
+        ],
+        [
+          "0xcbfb0"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xb8020",
+      "ranges": 455,
+      "bytes": 111928,
+      "computed": [
+        "0xd8f5f795",
+        "0xee7fbd8c",
+        "0x4602c048"
+      ],
+      "constant_locations": [
+        [
+          "0xc9510"
+        ],
+        [
+          "0xb34e8"
+        ],
+        [
+          "0xc95a8"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xc9510"
+        ],
+        [
+          "0xb34e8"
+        ],
+        [
+          "0xc95a8"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xb9d90",
+      "ranges": 2933,
+      "bytes": 62815,
+      "computed": [
+        "0x85a741b0",
+        "0x8bae23d4",
+        "0x7e0c097e"
+      ],
+      "constant_locations": [
+        [
+          "0xf16d0"
+        ],
+        [
+          "0x122280"
+        ],
+        [
+          "0xc75d8"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xf16d0"
+        ],
+        [],
+        []
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xc8628",
+      "ranges": 4,
+      "bytes": 9360,
+      "computed": [
+        "0x7053cd73",
+        "0xace2d707",
+        "0x946acba2"
+      ],
+      "constant_locations": [
+        [
+          "0xb9b48"
+        ],
+        [
+          "0xecc64"
+        ],
+        [
+          "0xc7400"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xb9b48"
+        ],
+        [
+          "0xecc64"
+        ],
+        [
+          "0xc7400"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xca828",
+      "ranges": 435,
+      "bytes": 67604,
+      "computed": [
+        "0x12c6904a",
+        "0x419cdff9",
+        "0xb514e857"
+      ],
+      "constant_locations": [
+        [
+          "0xf1e60"
+        ],
+        [
+          "0xe9bc8"
+        ],
+        [
+          "0xc6e00"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xf1e60"
+        ],
+        [
+          "0xe9bc8"
+        ],
+        [
+          "0xc6e00"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xcc5fc",
+      "ranges": 6,
+      "bytes": 121092,
+      "computed": [
+        "0xc9c4900c",
+        "0x7fc268ce",
+        "0x4a7cd29d"
+      ],
+      "constant_locations": [
+        [
+          "0xeba80"
+        ],
+        [
+          "0xf2798"
+        ],
+        [
+          "0xb4fa8"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xeba80"
+        ],
+        [
+          "0xf2798"
+        ],
+        [
+          "0xb4fa8"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xcce50",
+      "ranges": 457,
+      "bytes": 67440,
+      "computed": [
+        "0x4b53e420",
+        "0xb53ad4ba",
+        "0xd361ac82"
+      ],
+      "constant_locations": [
+        [
+          "0xd87e0"
+        ],
+        [
+          "0xb1fb8"
+        ],
+        [
+          "0xee2a8"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xd87e0"
+        ],
+        [
+          "0xb1fb8"
+        ],
+        [
+          "0xee2a8"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xce5b8",
+      "ranges": 1916,
+      "bytes": 585875,
+      "computed": [
+        "0x3dbf3a24",
+        "0xb1d05828",
+        "0xf87e8d9e"
+      ],
+      "constant_locations": [
+        [
+          "0x124308"
+        ],
+        [
+          "0xdb8c4"
+        ],
+        [
+          "0xc99e4"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0x124308"
+        ],
+        [
+          "0xdb8c4"
+        ],
+        [
+          "0xc99e4"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xd7330",
+      "ranges": 346,
+      "bytes": 45276,
+      "computed": [
+        "0xbb6c6f97",
+        "0xffa84726",
+        "0x682caa26"
+      ],
+      "constant_locations": [
+        [
+          "0xee2ac"
+        ],
+        [
+          "0xb4688"
+        ],
+        [
+          "0xc958c"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xee2ac"
+        ],
+        [
+          "0xb4688"
+        ],
+        [
+          "0xc958c"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xdc018",
+      "ranges": 2921,
+      "bytes": 62307,
+      "computed": [
+        "0xc76e97a",
+        "0xc0feddf4",
+        "0xe2fd645a"
+      ],
+      "constant_locations": [
+        [
+          "0x131d9c"
+        ],
+        [
+          "0xc6848"
+        ],
+        [
+          "0x13e440"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0x131d9c"
+        ],
+        [
+          "0xc6848"
+        ],
+        [
+          "0x13e440"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xea098",
+      "ranges": 456,
+      "bytes": 200580,
+      "computed": [
+        "0x16e8e115",
+        "0x30341702",
+        "0x271eab9d"
+      ],
+      "constant_locations": [
+        [
+          "0xca610"
+        ],
+        [
+          "0xebd8c"
+        ],
+        [
+          "0xc6d30"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xca610"
+        ],
+        [
+          "0xebd8c"
+        ],
+        [
+          "0xc6d30"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xee440",
+      "ranges": 443,
+      "bytes": 155560,
+      "computed": [
+        "0x6c46eb1c",
+        "0x184c1f17",
+        "0xfe8051ec"
+      ],
+      "constant_locations": [
+        [
+          "0xf10a0"
+        ],
+        [
+          "0x10b500"
+        ],
+        [
+          "0xf11b8"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xf10a0"
+        ],
+        [
+          "0x10b500"
+        ],
+        [
+          "0xf11b8"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xefe08",
+      "ranges": 343,
+      "bytes": 10724,
+      "computed": [
+        "0xf4d944c5",
+        "0xb4400ef5",
+        "0x96d16612"
+      ],
+      "constant_locations": [
+        [
+          "0xb6c24"
+        ],
+        [
+          "0xc6e04"
+        ],
+        [
+          "0xb02ec"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xb6c24"
+        ],
+        [
+          "0xc6e04"
+        ],
+        [
+          "0xb02ec"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xf2cc4",
+      "ranges": 455,
+      "bytes": 156440,
+      "computed": [
+        "0xcc61c6b0",
+        "0x41885b99",
+        "0x6fa8e39"
+      ],
+      "constant_locations": [
+        [
+          "0xcc2d8"
+        ],
+        [
+          "0xb22e0"
+        ],
+        [
+          "0xb5100"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xcc2d8"
+        ],
+        [
+          "0xb22e0"
+        ],
+        [
+          "0xb5100"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0xf4390",
+      "ranges": 5513,
+      "bytes": 113475,
+      "computed": [
+        "0xa29b38ef",
+        "0x22e8338b",
+        "0x4103aa02"
+      ],
+      "constant_locations": [
+        [
+          "0xcc054"
+        ],
+        [
+          "0xc6884"
+        ],
+        [
+          "0x13df98"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xcc054"
+        ],
+        [
+          "0xc6884"
+        ],
+        [
+          "0x13df98"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0x10b918",
+      "ranges": 5501,
+      "bytes": 113587,
+      "computed": [
+        "0x696c08dd",
+        "0x654a30cf",
+        "0x210c04a9"
+      ],
+      "constant_locations": [
+        [
+          "0xd849c"
+        ],
+        [
+          "0xf27b4"
+        ],
+        [
+          "0xedc28"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xd849c"
+        ],
+        [
+          "0xf27b4"
+        ],
+        [
+          "0xedc28"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0x1222b8",
+      "ranges": 299,
+      "bytes": 8725,
+      "computed": [
+        "0x5cb4a9b9",
+        "0xac8730be",
+        "0x7f83a3ff"
+      ],
+      "constant_locations": [
+        [
+          "0xb265c"
+        ],
+        [
+          "0xc848c"
+        ],
+        [
+          "0xccdc0"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xb265c"
+        ],
+        [
+          "0xc848c"
+        ],
+        [
+          "0xccdc0"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0x123f18",
+      "ranges": 2,
+      "bytes": 20,
+      "computed": [
+        "0xf05d2235",
+        "0x65699f78",
+        "0xb895a2c6"
+      ],
+      "constant_locations": [
+        [
+          "0xf12f0"
+        ],
+        [
+          "0xe83a0"
+        ],
+        [
+          "0xf2168"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xf12f0"
+        ],
+        [
+          "0xe83a0"
+        ],
+        [
+          "0xf2168"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0x124520",
+      "ranges": 3,
+      "bytes": 3824,
+      "computed": [
+        "0xfd2054e9",
+        "0x74a437ac",
+        "0x7d4741b6"
+      ],
+      "constant_locations": [
+        [
+          "0xebf30"
+        ],
+        [
+          "0xed6fc"
+        ],
+        [
+          "0x10b6e8"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xebf30"
+        ],
+        [
+          "0xed6fc"
+        ],
+        [
+          "0x10b6e8"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0x1252d0",
+      "ranges": 2925,
+      "bytes": 95550,
+      "computed": [
+        "0x330f5b72",
+        "0x417fb678",
+        "0x66f2e004"
+      ],
+      "constant_locations": [
+        [
+          "0xd84c8"
+        ],
+        [
+          "0x124f70"
+        ],
+        [
+          "0xb1fbc"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xd84c8"
+        ],
+        [
+          "0x124f70"
+        ],
+        [
+          "0xb1fbc"
+        ]
+      ],
+      "matched": true
+    },
+    {
+      "table": "0x132080",
+      "ranges": 2923,
+      "bytes": 60390,
+      "computed": [
+        "0x68da3de8",
+        "0x652609a",
+        "0x2840f358"
+      ],
+      "constant_locations": [
+        [
+          "0xcc36c"
+        ],
+        [
+          "0xe7d80"
+        ],
+        [
+          "0xb4c94"
+        ]
+      ],
+      "constant_references_in_listings": [
+        [
+          "0xcc36c"
+        ],
+        [
+          "0xe7d80"
+        ],
+        [
+          "0xb4c94"
+        ]
+      ],
+      "matched": true
+    }
+  ]
+}

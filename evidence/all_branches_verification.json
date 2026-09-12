@@ -1,0 +1,62 @@
+{
+  "binary_sha256": "ba4ca36d31c84eed793845167062c6280ca5e4a1325259c66a1e27c1fe7b88a6",
+  "applied_sites": 2682,
+  "branch_comparisons": 8046,
+  "exception_cases": [
+    {
+      "ports": [],
+      "error": 0,
+      "input_count": 0,
+      "mask": 7166,
+      "result": 0
+    },
+    {
+      "ports": [
+        0
+      ],
+      "error": 0,
+      "input_count": 0,
+      "mask": 7166,
+      "result": 0
+    },
+    {
+      "ports": [
+        4294967295
+      ],
+      "error": 0,
+      "input_count": 0,
+      "mask": 7166,
+      "result": 0
+    },
+    {
+      "ports": [
+        1
+      ],
+      "error": 0,
+      "input_count": 0,
+      "mask": 7166,
+      "result": 1
+    },
+    {
+      "ports": [
+        0,
+        4294967295,
+        1234
+      ],
+      "error": 0,
+      "input_count": 0,
+      "mask": 7166,
+      "result": 1
+    },
+    {
+      "ports": [
+        1234
+      ],
+      "error": 5,
+      "input_count": 0,
+      "mask": 7166,
+      "result": 0
+    }
+  ],
+  "scope": "Local rewrite equivalence, not whole-program equivalence. Mach API mocked; no claim about live kernel behavior."
+}

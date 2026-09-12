@@ -1,0 +1,13 @@
+{
+  "canonical_functions": 843,
+  "decompiled_functions": 843,
+  "branch_rewrites": 2682,
+  "stack_pair_sites": 1474,
+  "total_instruction_sites": 4156,
+  "decoded_tables": 24,
+  "integrity_tables_verified": 23,
+  "initializer_tables": 1,
+  "branch_equivalence_cases": 8046,
+  "stack_pair_equivalence_cases": 2211,
+  "live_ios_tested": false
+}

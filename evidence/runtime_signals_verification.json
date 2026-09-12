@@ -1,0 +1,41 @@
+{
+  "atomic_emitters": 10,
+  "aggregator_cases": 11,
+  "initializer": "8VDTV2QZMS.com.threatmetrix",
+  "debugger": [
+    {
+      "flags": 0,
+      "error": 0,
+      "result": 0
+    },
+    {
+      "flags": 2048,
+      "error": 0,
+      "result": 1
+    },
+    {
+      "flags": 2048,
+      "error": 5,
+      "result": 0
+    }
+  ],
+  "in_memory_mutations": [
+    {
+      "changed_address": "0x1234c",
+      "debugger_result": 0,
+      "guard_mask": 7
+    },
+    {
+      "changed_address": "0x5e13c",
+      "debugger_result": 0,
+      "guard_mask": 7
+    },
+    {
+      "changed_address": "0x7c5fc",
+      "debugger_result": 0,
+      "guard_mask": 7
+    }
+  ],
+  "flag_encoding_cases": 192,
+  "scope": "Original ARM64, fresh isolated memory. getpid/sysctl/arc4random_buf modelled. No live app/server validation."
+}

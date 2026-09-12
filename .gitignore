@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+samples/
+results/
+*.i64
+*.idb
+*.ipa
+*.dylib
+*.zip
