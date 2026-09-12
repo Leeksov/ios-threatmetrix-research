@@ -1,0 +1,56 @@
+{
+  "sample_sha256": "ba4ca36d31c84eed793845167062c6280ca5e4a1325259c66a1e27c1fe7b88a6",
+  "sections": [
+    {
+      "segment": "__TEXT",
+      "section": "__text",
+      "address": "0x52b8",
+      "file_offset": "0x52b8",
+      "size": "0x8cd74",
+      "size_bytes": 576884,
+      "flags": "0x80000400",
+      "segment_maxprot": 5,
+      "segment_initprot": 5
+    },
+    {
+      "segment": "__DATA",
+      "section": "__mod_init_func",
+      "address": "0xa0768",
+      "file_offset": "0xa0768",
+      "size": "0x8",
+      "size_bytes": 8,
+      "flags": "0x9",
+      "segment_maxprot": 3,
+      "segment_initprot": 3,
+      "pointers_at_image_base_zero": [
+        "0x27640"
+      ]
+    },
+    {
+      "segment": "__DATA",
+      "section": "__data",
+      "address": "0xb0040",
+      "file_offset": "0xb0040",
+      "size": "0x8e458",
+      "size_bytes": 582744,
+      "flags": "0x0",
+      "segment_maxprot": 3,
+      "segment_initprot": 3
+    },
+    {
+      "segment": "__ETC",
+      "section": "__PII",
+      "address": "0x140000",
+      "file_offset": "0x140000",
+      "size": "0x11db0",
+      "size_bytes": 73136,
+      "flags": "0x0",
+      "segment_maxprot": 3,
+      "segment_initprot": 3,
+      "zero_bytes": 73136,
+      "all_zero": true,
+      "sha256": "ff35e83f9f1260bc889e5f97b83e4cf521f5495dd69810b8637a228cf51f6832"
+    }
+  ],
+  "attribution_note": "Section presence is measured; association with Arxan was an analyst-supplied clue, not a vendor signature verification."
+}

@@ -2,7 +2,7 @@
 
 Static analysis of ARM64 **TMXProfiling / ThreatMetrix 7.3.29**: control-flow obfuscation, table-driven integrity checks, failure accumulation, and reporting through the SDK profile.
 
-**[Technical report](docs/TECHNICAL_REPORT.md)** · **[Protection layer model](models/guard_layer_model.c)** · **[Verification evidence](evidence/)**
+**[Obfuscation and Arxan attribution](docs/ARXAN_OBFUSCATION.md)** · **[Technical report](docs/TECHNICAL_REPORT.md)** · **[Protection layer model](models/guard_layer_model.c)** · **[Verification evidence](evidence/)**
 
 ## Findings
 
@@ -36,6 +36,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 
+python tools/inspect_obfuscation.py /path/to/TMXProfiling
 python tools/decode_guard_tables.py /path/to/TMXProfiling
 python tools/verify_guard_tables.py /path/to/TMXProfiling
 python tools/verify_runtime_signals.py /path/to/TMXProfiling
@@ -67,7 +68,7 @@ python -m unittest discover -s tests -v
 
 ## Scope and limitations
 
-The documented table-driven layer and reporting paths have been reconstructed. Full SDK execution on iOS, behavior with a nonzero ASLR slide, and server-side decisions have not been tested. Arxan was an initial attribution hypothesis; the protector's vendor and version have not been independently established. Some initial decompilations contained incorrect types and `noreturn` annotations. Key conclusions were checked against instructions and emulation.
+The documented table-driven layer and reporting paths have been reconstructed. Full SDK execution on iOS, behavior with a nonzero ASLR slide, and server-side decisions have not been tested. The confirmed `__ETC,__PII` section provides a concrete marker for the analyst-supplied Arxan attribution. The marker's exclusivity and exact protector version are not independently established; see the [attribution evidence](docs/ARXAN_OBFUSCATION.md#1-the-__pii-clue-and-arxan-attribution). Some initial decompilations contained incorrect types and `noreturn` annotations. Key conclusions were checked against instructions and emulation.
 
 ## Repository layout
 

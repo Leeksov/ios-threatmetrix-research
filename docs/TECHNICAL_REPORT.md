@@ -176,4 +176,4 @@ The following were established algorithmically and through tests:
 - guard-flag packing and the static path to `prst`;
 - local equivalence of the normalization rewrites.
 
-The following have not been validated through a live run: the complete SDK lifecycle, behavior with a nonzero ASLR slide, all sources of product flags, all network fields, and server-side decisions. Pseudocode for every function is not formal verification of the entire application. Arxan was an initial attribution hypothesis; the protector's vendor and version have not been independently established.
+The following have not been validated through a live run: the complete SDK lifecycle, behavior with a nonzero ASLR slide, all sources of product flags, all network fields, and server-side decisions. Pseudocode for every function is not formal verification of the entire application. The subsequently confirmed `__ETC,__PII` marker and the basis for Arxan attribution are documented separately in [Arxan-Attributed Obfuscation](ARXAN_OBFUSCATION.md). The marker's exclusivity and exact protector version have not been independently established.
