@@ -2,8 +2,6 @@
 
 Addresses below assume image base 0. On a device, account for ASLR. This analysis applies to the sample identified by the hash in the repository's root README.
 
-**Author:** Leeksov — [leeksov@gmail.com](mailto:leeksov@gmail.com)
-
 ## 1. Protection layer structure
 
 The protector mixes meaningful checks with generated branches, opaque predicates, table-driven range descriptions, and global state. The expression `x*(x-1)&1` always evaluates to 0, but is often compared with a meaningful condition. Removing the whole expression together with that condition would remove behavior.
