@@ -1,8 +1,6 @@
-# ThreatMetrix / TMXProfiling — Protection Layer Analysis
+# ThreatMetrix / TMXProfiling — Protection Layer Research
 
 Static analysis of ARM64 **TMXProfiling / ThreatMetrix 7.3.29**: control-flow obfuscation, table-driven integrity checks, failure accumulation, and reporting through the SDK profile.
-
-**Author:** Leeksov — [leeksov@gmail.com](mailto:leeksov@gmail.com)
 
 **[Technical report](docs/TECHNICAL_REPORT.md)** · **[Protection layer model](models/guard_layer_model.c)** · **[Verification evidence](evidence/)**
 
